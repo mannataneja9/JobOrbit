@@ -1,0 +1,13 @@
+node_modules
+dist
+coverage
+.env.local
+.env.*.local
+.vercel
+.netlify
+*.log
+.DS_Store
+
+# Backend
+backend/target/
+backend/uploads/
